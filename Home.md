@@ -159,7 +159,4 @@ Open an issue on the [[GitHub repository](https://github.com/rahul-unity/logkit/
 
 🚀 **Happy Logging with LogKit!**
 
-```
-
----
 
