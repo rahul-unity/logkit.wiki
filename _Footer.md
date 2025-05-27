@@ -1,5 +1,3 @@
----
-
 ## 🙏 A Note from the Author
 
 LogKit was built to provide a hassle-free, production-ready logging experience across Flutter platforms — from Android to WebAssembly.  
